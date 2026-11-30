@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/zoro6u/Algo-Arena/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/zoro6u/Algo-Arena/tree/master/1260-shift-2d-grid) |
 | [1331-rank-transform-of-an-array](https://github.com/zoro6u/Algo-Arena/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/zoro6u/Algo-Arena/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/zoro6u/Algo-Arena/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/zoro6u/Algo-Arena/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/zoro6u/Algo-Arena/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/zoro6u/Algo-Arena/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1096-brace-expansion-ii](https://github.com/zoro6u/Algo-Arena/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/zoro6u/Algo-Arena/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/zoro6u/Algo-Arena/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/zoro6u/Algo-Arena/tree/master/1386-cinema-seat-allocation) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/zoro6u/Algo-Arena/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/zoro6u/Algo-Arena/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -558,4 +560,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/zoro6u/Algo-Arena/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/zoro6u/Algo-Arena/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
